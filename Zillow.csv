@@ -1,0 +1,151 @@
+﻿ID,metro,price,bedrooms,bathrooms,square_feet,zip_code,has_parking,pets_allowed_bin,in_unit_laundry,has_luxury_amenities,text
+1,Chicago,801,0,1,430,60603,0,1,1,1,This building offers a fitness center. Less than 10% of buildings in Chicago have this feature.
+2,Chicago,2455,1,1,779,60605,1,1,1,1,"AMLI 901's Chicago apartments put residents in touch with the rhythm of the city. Our South Loop luxury apartments offer designer interior finishes and incomparable amenities, and we are surrounded by great shopping, exciting night life, and outstanding restaurants. Our downtown Chicago apartments exemplify the latest in city living."
+3,Chicago,3330,2,2,1123,60605,1,1,1,1,"AMLI 902's Chicago apartments put residents in touch with the rhythm of the city. Our South Loop luxury apartments offer designer interior finishes and incomparable amenities, and we are surrounded by great shopping, exciting night life, and outstanding restaurants. Our downtown Chicago apartments exemplify the latest in city living."
+4,Chicago,4261,3,2,1385,60605,1,1,1,1,"AMLI 903's Chicago apartments put residents in touch with the rhythm of the city. Our South Loop luxury apartments offer designer interior finishes and incomparable amenities, and we are surrounded by great shopping, exciting night life, and outstanding restaurants. Our downtown Chicago apartments exemplify the latest in city living."
+5,Chicago,2259,0,1,415,60607,0,0,1,1,This building features access to a pool. Less than 3% of buildings in Chicago have this amenity.
+6,Chicago,2670,1,1,577,60607,0,0,1,1,This building features access to a pool. Less than 4% of buildings in Chicago have this amenity.
+7,Chicago,4734,2,2,1163,60607,0,0,1,1,This building features access to a pool. Less than 5% of buildings in Chicago have this amenity.
+8,Chicago,2328,0,1,417,60642,0,1,1,1,This building features a clubhouse. Less than 2% of buildings in Chicago have this amenity.
+9,Chicago,3264,1,1,624,60642,0,1,1,1,This building features a clubhouse. Less than 3% of buildings in Chicago have this amenity.
+10,Chicago,4063,2,2,951,60642,0,1,1,1,This building features a clubhouse. Less than 4% of buildings in Chicago have this amenity.
+11,Chicago,2050,2,2,964,60605,1,0,0,1,"This community is close to campus, and is convenient for students."
+12,Chicago,5416,4,2,1085,60605,1,0,0,1,"This community is close to campus, and is convenient for students."
+13,Chicago,1441,0,1,315,60613,0,1,0,1,This building offers a fitness center. Less than 10% of buildings in Chicago have this feature.
+14,Chicago,1595,1,1,510,60613,0,1,0,1,This building offers a fitness center. Less than 11% of buildings in Chicago have this feature.
+15,Chicago,904,0,1,411,60640,0,0,1,1,This building offers a fitness center. Less than 10% of buildings in Chicago have this feature.
+16,Chicago,2871,1,1,644,60607,1,1,1,1,This building features a clubhouse. Less than 3% of buildings in Chicago have this amenity.
+17,Chicago,4383,2,2,1049,60607,1,1,1,1,This building features a clubhouse. Less than 4% of buildings in Chicago have this amenity.
+18,Chicago,1375,0,1,400,60615,0,1,0,0,"Newly renovated apartments honor the architect's innovative vision with open floor plans and contemporary design. Our new kitchens boast granite countertops and stainless steel appliances, new bathrooms feature ceramic tile and spacious closets have built-in organizers."
+19,Chicago,1675,1,1,650,60615,0,1,0,0,"Newly renovated apartments honor the architect's innovative vision with open floor plans and contemporary design. Our new kitchens boast granite countertops and stainless steel appliances, new bathrooms feature ceramic tile and spacious closets have built-in organizers."
+20,Chicago,1825,2,2,850,60615,0,1,0,0,"Newly renovated apartments honor the architect's innovative vision with open floor plans and contemporary design. Our new kitchens boast granite countertops and stainless steel appliances, new bathrooms feature ceramic tile and spacious closets have built-in organizers."
+21,Chicago,2095,0,1,565,60654,1,1,1,1,This building offers a fitness center. Less than 10% of buildings in Chicago have this feature.
+22,Chicago,2495,1,1,632,60654,1,1,1,1,This building offers a fitness center. Less than 11% of buildings in Chicago have this feature.
+23,Chicago,2138,0,1,493,60610,0,1,1,1,This building features access to a pool. Less than 3% of buildings in Chicago have this amenity.
+24,Chicago,3766,2,1,980,60610,0,1,1,1,This building features access to a pool. Less than 4% of buildings in Chicago have this amenity.
+25,Chicago,4441,2,2,1260,60610,0,1,1,1,This building features access to a pool. Less than 5% of buildings in Chicago have this amenity.
+26,Chicago,2524,0,1,518,60611,1,1,0,1,This building features a clubhouse. Less than 2% of buildings in Chicago have this amenity.
+27,Chicago,3027,1,1,698,60611,1,1,0,1,This building features a clubhouse. Less than 3% of buildings in Chicago have this amenity.
+28,Chicago,4639,2,2,1196,60611,1,1,0,1,This building features a clubhouse. Less than 4% of buildings in Chicago have this amenity.
+29,Chicago,2407,0,1,516,60654,1,1,1,1,This building features access to a pool. Less than 3% of buildings in Chicago have this amenity.
+30,Chicago,2879,1,1,613,60654,1,1,1,1,This building features access to a pool. Less than 4% of buildings in Chicago have this amenity.
+31,Chicago,4518,2,2,1219,60654,1,1,1,1,This building features access to a pool. Less than 5% of buildings in Chicago have this amenity.
+32,Chicago,650,0,1,300,60612,0,0,0,0,"The neighborhood has a four-season climate, with warm summers and cold, snowy winters. Taylor Street is a local focal point, lined with restaurants and cafés, while nearby streets add everyday dining and coffee options. "
+33,Chicago,2645,1,1,707,60612,1,1,1,1,"The neighborhood has a four-season climate, with warm summers and cold, snowy winters. Taylor Street is a local focal point, lined with restaurants and cafés, while nearby streets add everyday dining and coffee options. "
+34,Chicago,3206,2,1,794,60612,1,1,1,1,"The neighborhood has a four-season climate, with warm summers and cold, snowy winters. Taylor Street is a local focal point, lined with restaurants and cafés, while nearby streets add everyday dining and coffee options. "
+35,Chicago,3382,2,2,925,60612,1,1,1,1,"The neighborhood has a four-season climate, with warm summers and cold, snowy winters. Taylor Street is a local focal point, lined with restaurants and cafés, while nearby streets add everyday dining and coffee options. "
+36,Chicago,1591,0,1,600,60660,1,1,1,1,This building offers a fitness center. Less than 10% of buildings in Chicago have this feature.
+37,Chicago,2364,1,1,800,60660,1,1,1,1,This building offers a fitness center. Less than 11% of buildings in Chicago have this feature.
+38,Chicago,1474,0,1,476,60613,1,1,0,1,"The lakefront offers beaches, paths and outdoor recreation, while nearby parks provide green space and places to play. The neighborhood’s storied music and theater history is visible around the Uptown Theatre and the Aragon Ballroom; dining ranges from casual neighborhood spots to restaurants along Broadway and Argyle Street, with cafés and everyday shopping nearby."
+39,Chicago,1733,1,1,580,60613,1,1,0,1,"The lakefront offers beaches, paths and outdoor recreation, while nearby parks provide green space and places to play. The neighborhood’s storied music and theater history is visible around the Uptown Theatre and the Aragon Ballroom; dining ranges from casual neighborhood spots to restaurants along Broadway and Argyle Street, with cafés and everyday shopping nearby."
+40,Chicago,2209,2,1,903,60613,1,1,0,1,"The lakefront offers beaches, paths and outdoor recreation, while nearby parks provide green space and places to play. The neighborhood’s storied music and theater history is visible around the Uptown Theatre and the Aragon Ballroom; dining ranges from casual neighborhood spots to restaurants along Broadway and Argyle Street, with cafés and everyday shopping nearby."
+41,Chicago,550,1,1,120,60626,1,0,0,0,"This clean, comfortable space comes furnished with a bed, mattress, a rug, nightstand, and lamp, plus a large closet. "
+42,Chicago,2800,2,1,887,60657,1,0,0,1,This building offers a fitness center. Less than 11% of buildings in Chicago have this feature.
+43,Chicago,3100,3,1,1105,60657,1,0,0,1,This building offers a fitness center. Less than 12% of buildings in Chicago have this feature.
+44,Chicago,1795,0,1,421,60637,0,1,0,0,"Nestled just steps from the University of Chicago, you'll have the best of Hyde Park right at your fingertipsboutique shops, cozy cafes, scenic parks, and renowned cultural attractions like the Museum of Science and Industry. "
+45,Chicago,1650,1,1,602,60637,0,1,0,0,"Nestled just steps from the University of Chicago, you'll have the best of Hyde Park right at your fingertipsboutique shops, cozy cafes, scenic parks, and renowned cultural attractions like the Museum of Science and Industry. "
+46,Chicago,2395,2,1,866,60637,0,1,0,0,"Nestled just steps from the University of Chicago, you'll have the best of Hyde Park right at your fingertipsboutique shops, cozy cafes, scenic parks, and renowned cultural attractions like the Museum of Science and Industry. "
+47,Chicago,1795,0,1,350,60602,1,1,0,1,"This beautifully renovated, storied high-rise grey-stone has a 24/7 doorman, secure entry, elevator and laundry on every floor."
+48,Chicago,1935,1,1,715,60615,1,1,0,1,This building features access to a pool. Less than 3% of buildings in Chicago have this amenity.
+49,Chicago,2195,2,2,1095,60615,1,1,0,1,This building features access to a pool. Less than 4% of buildings in Chicago have this amenity.
+50,Chicago,3020,3,2,1255,60615,1,1,0,1,This building features access to a pool. Less than 5% of buildings in Chicago have this amenity.
+51,LA,945,0,1,400,90017,0,1,0,0,This is the perfect location for someone that wants to live in the heart of the city but 1/4 mile from Downtown LA and 1 mile from Korea town. 
+52,LA,2689,1,1,727,90028,1,1,1,1,This building offers a fitness center. Less than 10% of buildings in Los Angeles have this feature.
+53,LA,3344,2,2,1081,90028,1,1,1,1,This building offers a fitness center. Less than 11% of buildings in Los Angeles have this feature.
+54,LA,1856,0,1,450,90028,1,1,0,1,This building offers a fitness center. Less than 9% of buildings in Los Angeles have this feature.
+55,LA,2371,1,1,700,90028,1,1,0,1,This building offers a fitness center. Less than 10% of buildings in Los Angeles have this feature.
+56,LA,4456,3,3.5,1468,90031,1,1,1,1,This building features a clubhouse. Less than 3% of buildings in Los Angeles have this amenity.
+57,LA,1930,1,1,750,91304,1,1,0,1,This building offers a fitness center. Less than 9% of buildings in Los Angeles have this feature.
+58,LA,2680,2,2,950,91304,1,1,0,1,This building offers a fitness center. Less than 10% of buildings in Los Angeles have this feature.
+59,LA,1000,1,1,400,90029,0,1,0,0,NA
+60,LA,3533,2,2,1268,91601,1,1,0,1,This building offers a fitness center. Less than 10% of buildings in Los Angeles have this feature.
+61,LA,4581,3,1,1363,91601,1,1,0,1,This building offers a fitness center. Less than 11% of buildings in Los Angeles have this feature.
+62,LA,2097,0,1,609,91303,1,1,1,1,This building features a clubhouse. Less than 3% of buildings in Los Angeles have this amenity.
+63,LA,2192,1,1,632,91303,1,1,1,1,This building features a clubhouse. Less than 4% of buildings in Los Angeles have this amenity.
+64,LA,2885,2,2,1123,91303,1,1,1,1,This building features a clubhouse. Less than 5% of buildings in Los Angeles have this amenity.
+65,LA,2120,0,1,329,90025,0,0,1,1,This building offers a fitness center. Less than 9% of buildings in Los Angeles have this feature.
+66,LA,2088,0,1,469,90017,0,1,1,1,This building offers a fitness center. Less than 9% of buildings in Los Angeles have this feature.
+67,LA,2452,1,1,647,90017,0,1,1,1,This building offers a fitness center. Less than 10% of buildings in Los Angeles have this feature.
+68,LA,2968,2,1,845,90017,0,1,1,1,This building offers a fitness center. Less than 11% of buildings in Los Angeles have this feature.
+69,LA,3196,2,2,937,90017,0,1,1,1,This building offers a fitness center. Less than 12% of buildings in Los Angeles have this feature.
+70,LA,2085,0,1,603,91367,1,1,1,1,This building features a clubhouse. Less than 3% of buildings in Los Angeles have this amenity.
+71,LA,1498,1,1,281,90048,1,0,0,1,This building offers a fitness center. Less than 9% of buildings in Los Angeles have this feature.
+72,LA,2970,2,2,1097,91367,1,1,1,1,This building features a clubhouse. Less than 5% of buildings in Los Angeles have this amenity.
+73,LA,795,0,1,195,90028,1,0,1,1,This building features a clubhouse. Less than 3% of buildings in Los Angeles have this amenity.
+74,LA,2791,1,1,730,90028,1,1,0,1,This building features a clubhouse. Less than 4% of buildings in Los Angeles have this amenity.
+75,LA,3100,2,1,900,90028,1,1,0,1,This building features a clubhouse. Less than 5% of buildings in Los Angeles have this amenity.
+76,LA,3648,2,2,1062,90028,1,1,0,1,This building features a clubhouse. Less than 6% of buildings in Los Angeles have this amenity.
+77,LA,2839,0,1,469,90016,1,1,0,1,This building offers a fitness center. Less than 9% of buildings in Los Angeles have this feature.
+78,LA,3158,1,1,564,90016,1,1,0,1,This building offers a fitness center. Less than 10% of buildings in Los Angeles have this feature.
+79,LA,4738,2,1,843,90016,1,1,0,1,This building offers a fitness center. Less than 11% of buildings in Los Angeles have this feature.
+80,LA,6268,2,2,1109,90016,1,1,0,1,This building offers a fitness center. Less than 12% of buildings in Los Angeles have this feature.
+81,LA,1249,1,1,458,90036,1,1,0,1,This building features a clubhouse. Less than 3% of buildings in Los Angeles have this amenity.
+82,LA,3035,2,2,988,90036,1,1,0,1,This building offers a fitness center. Less than 10% of buildings in Los Angeles have this feature.
+83,LA,2574,1,1,604,91601,1,1,1,1,This building features a clubhouse. Less than 3% of buildings in Los Angeles have this amenity.
+84,LA,3488,2,2,1082,91601,1,1,1,1,This building features a clubhouse. Less than 4% of buildings in Los Angeles have this amenity.
+85,LA,2605,0,1,507,91423,1,1,1,1,This building offers a fitness center. Less than 9% of buildings in Los Angeles have this feature.
+86,LA,2995,1,1,603,91423,1,1,1,1,This building offers a fitness center. Less than 10% of buildings in Los Angeles have this feature.
+87,LA,4745,2,2,1118,91423,1,1,1,1,This building offers a fitness center. Less than 11% of buildings in Los Angeles have this feature.
+88,LA,1900,1,1,550,91303,1,1,0,1,This building features access to a pool. Less than 10% of buildings in Los Angeles have this amenity.
+89,LA,2434,1,1,581,91303,0,1,0,1,This building offers a fitness center. Less than 9% of buildings in Los Angeles have this feature.
+90,LA,2234,0,1,611,91303,0,1,0,1,This building offers a fitness center. Less than 10% of buildings in Los Angeles have this feature.
+91,LA,3659,2,2,1173,91303,0,1,0,1,This building offers a fitness center. Less than 11% of buildings in Los Angeles have this feature.
+92,LA,3231,2,2,920,91403,1,1,1,1,This building offers a fitness center. Less than 9% of buildings in Los Angeles have this feature.
+93,LA,2449,2,2,945,91304,1,1,1,1,This building offers a fitness center. Less than 9% of buildings in Los Angeles have this feature.
+94,LA,2228,0,1,584,90012,1,1,0,1,This building offers a fitness center. Less than 9% of buildings in Los Angeles have this feature.
+95,LA,1395,1,1,550,90006,0,1,0,1,"These newly remodeled state-of-the-art units have brand new wood floors, recessed lighting, and ceiling fans."
+96,LA,3188,2,2,1059,90012,1,1,0,1,This building offers a fitness center. Less than 11% of buildings in Los Angeles have this feature.
+97,LA,2341,0,1,461,90012,0,1,1,1,This building features a clubhouse. Less than 3% of buildings in Los Angeles have this amenity.
+98,LA,2395,1,1,564,90012,0,1,1,1,This building features a clubhouse. Less than 4% of buildings in Los Angeles have this amenity.
+99,LA,3764,2,1,900,90012,0,1,1,1,This building features a clubhouse. Less than 5% of buildings in Los Angeles have this amenity.
+100,LA,3859,2,2,1072,90012,0,1,1,1,This building features a clubhouse. Less than 6% of buildings in Los Angeles have this amenity.
+101,NYC,4650,1,1,667,10036,1,1,0,1,This building features access to a pool. Less than 19% of buildings in New York have this amenity.
+102,NYC,7047,2,2,945,10036,1,1,0,1,This building features access to a pool. Less than 20% of buildings in New York have this amenity.
+103,NYC,8149,3,2,1126,10036,1,1,0,1,This building features access to a pool. Less than 21% of buildings in New York have this amenity.
+104,NYC,2517,0,1,468,10454,1,1,1,1,This building features access to a pool. Less than 19% of buildings in New York have this amenity.
+105,NYC,3557,2,2,1015,10454,1,1,1,1,This building features access to a pool. Less than 21% of buildings in New York have this amenity.
+106,NYC,4667,3,2,1094,10454,1,1,1,1,This building features access to a pool. Less than 22% of buildings in New York have this amenity.
+107,NYC,2994,0,1,459,10451,1,1,1,1,This building features access to a deck. Less than 11% of buildings in New York have this amenity.
+108,NYC,3257,1,1,699,10451,1,1,1,1,This building features access to a deck. Less than 12% of buildings in New York have this amenity.
+109,NYC,3972,2,2,857,10451,1,1,1,1,This building features access to a deck. Less than 13% of buildings in New York have this amenity.
+110,NYC,4927,3,2,1065,10451,1,1,1,1,This building features access to a deck. Less than 14% of buildings in New York have this amenity.
+111,NYC,3050,1,1,579,11224,1,1,1,1,A patio is a rare feature. Less than 7% of buildings in New York have this amenity.
+112,NYC,4525,2,1,807,11224,1,1,1,1,A patio is a rare feature. Less than 8% of buildings in New York have this amenity.
+113,NYC,5275,2,2,920,11224,1,1,1,1,A patio is a rare feature. Less than 9% of buildings in New York have this amenity.
+114,NYC,2515,0,1,538,10304,0,1,1,1,This building features access to a pool. Less than 19% of buildings in New York have this amenity.
+115,NYC,3083,1,1,599,10304,0,1,1,1,This building features access to a pool. Less than 20% of buildings in New York have this amenity.
+116,NYC,3968,2,1,716,10304,0,1,1,1,This building features access to a pool. Less than 21% of buildings in New York have this amenity.
+117,NYC,2850,0,1,557,11692,1,1,1,1,This building features a clubhouse. Less than 14% of buildings in New York have this amenity.
+118,NYC,3400,1,1,659,11692,1,1,1,1,This building features a clubhouse. Less than 15% of buildings in New York have this amenity.
+119,NYC,3650,2,2,906,11692,1,1,1,1,This building features a clubhouse. Less than 16% of buildings in New York have this amenity.
+120,NYC,3897,0,1,495,10005,1,1,1,1,"Located in Manhattan's Financial District, enjoy the convenience of on-site amenities and premier resident services. "
+121,NYC,5482,1,1,818,10005,1,1,1,1,"Located in Manhattan's Financial District, enjoy the convenience of on-site amenities and premier resident services. "
+122,NYC,7999,2,2,1079,10005,1,1,1,1,"Located in Manhattan's Financial District, enjoy the convenience of on-site amenities and premier resident services. "
+123,NYC,4876,0,1,433,10001,0,1,1,1,This building features access to a pool. Less than 19% of buildings in New York have this amenity.
+124,NYC,6217,1,1,702,10001,0,1,1,1,This building features access to a pool. Less than 20% of buildings in New York have this amenity.
+125,NYC,8351,2,2,1061,10001,0,1,1,1,This building features access to a pool. Less than 21% of buildings in New York have this amenity.
+126,NYC,1999,1,1,990,10458,1,1,0,0,Freshly painted quiet one bedroom apartment in well-maintained building with laundry room security system remote access. Apartment features spacious bedroom with two large closets open concept living room kitchen and large bathroom. 
+127,NYC,2000,1,1,600,11358,1,0,0,0,The building is close to the commercial area and the LIRR. Apartment is on the 3rd floor (walk-up).
+128,NYC,1600,1,1,900,11417,1,0,0,0,NA
+129,NYC,2000,1,1,700,10021,1,1,1,0,NA
+130,NYC,2000,1,1,650,11385,1,0,0,0,"Second floor good condition have one bedroom one bath ,living room kitchen. utility including cold water and heating .close park .store.bus, convenient everything "
+131,NYC,1750,0,1,550,11385,1,0,0,0,Bright and Beautiful studio apartment in Ridgewood . 
+132,NYC,1200,1,1,1314,11419,1,0,0,0,A small self-contained apartment
+133,NYC,1000,0,1,200,11367,1,0,0,0,"Newly renovated 3rd-floor attic apartment in an attached townhouse featuring an open kitchen, living, and dining area with an electric hot plate and storage space. "
+134,NYC,2845,1,1,540,10463,1,1,0,1,"The elegant lobby boasts a 24-hour doorman always eager to lend a hand. Inside, you can find a 100,000 square foot fitness facility and spa, with a 75-foot swimming pool, indoor tennis and basketball courts, as well as a cafe and sun deck. "
+135,NYC,2850,3,1.5,1150,10461,1,0,0,0,"Located in the Pelham Bay area, the property offers convenient access to the 6 subway line at Middletown Road and Buhre Avenue stations, making commuting straightforward. "
+136,NYC,2500,2,1,800,10306,1,0,1,0,"This inviting residence offers a practical layout with two bedrooms, a full bathroom, and living space designed for everyday comfort. "
+137,NYC,7997,2,2,979,10025,1,1,1,1,This building features access to a pool. Less than 20% of buildings in New York have this amenity.
+138,NYC,6250,3,2,1272,10451,1,1,1,1,This building features a game room. Less than 11% of buildings in New York have this amenity.
+139,NYC,10266,2,2,1225,10023,1,1,1,1,"In three unique buildings surrounding a vibrant new park on the Upper West Side of New York City, Waterline Square presents a visionary new waterfront community. "
+140,NYC,7750,1,1,819,10023,1,1,1,1,"In three unique buildings surrounding a vibrant new park on the Upper West Side of New York City, Waterline Square presents a visionary new waterfront community. "
+141,NYC,29500,4,4,2436,10023,1,1,1,1,"In three unique buildings surrounding a vibrant new park on the Upper West Side of New York City, Waterline Square presents a visionary new waterfront community. "
+142,NYC,8071,2,2,1284,11222,0,1,1,1,This building features access to a pool. Less than 19% of buildings in New York have this amenity.
+143,NYC,3360,0,1,496,11201,0,1,0,1,"AVA Fort Greene offers an expansive fitness center, resident chill lounge, WiFi access in common areas, bike racks and storage space. "
+144,NYC,3849,1,1,678,11201,0,1,0,1,"AVA Fort Greene offers an expansive fitness center, resident chill lounge, WiFi access in common areas, bike racks and storage space. "
+145,NYC,5649,2,2,1012,11201,0,1,0,1,"AVA Fort Greene offers an expansive fitness center, resident chill lounge, WiFi access in common areas, bike racks and storage space. "
+146,NYC,3897,0,1,495,10005,1,1,1,1,"Located in Manhattan's Financial District, enjoy the convenience of on-site amenities and premier resident services. "
+147,NYC,5482,1,1,818,10005,1,1,1,1,"Located in Manhattan's Financial District, enjoy the convenience of on-site amenities and premier resident services. "
+148,NYC,7469,2,1,1075,10005,1,1,1,1,"Located in Manhattan's Financial District, enjoy the convenience of on-site amenities and premier resident services. "
+149,NYC,6562,1,1,682,10069,1,1,1,1,"Residents can enjoy the convenience of 24-hour concierge service, the tranquility of our private landscaped courtyard, and exclusive access to La Palestra Athletic Club and Spa. "
+150,NYC,10468,2,2,1258,10069,1,1,1,1,"Residents can enjoy the convenience of 25-hour concierge service, the tranquility of our private landscaped courtyard, and exclusive access to La Palestra Athletic Club and Spa."
