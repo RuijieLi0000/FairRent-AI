@@ -1,8 +1,5 @@
 # FairRent-AI
 
-**CS 441 Final Project (Fall 2026) — Rental Deal Detection and 2027–2028 Price Forecasting**  
-**Author:** Ruijie Li (`ruijiel4`)
-
 ## Overview
 FairRent AI is a two-stage machine learning system designed to estimate objective 2026 fair monthly rents for apartments in **New York City**, **Los Angeles**, and **Chicago**, classify listings as **Underpriced**, **Fair**, or **Overpriced**, and forecast expected rents for **2027 and 2028**.
 
